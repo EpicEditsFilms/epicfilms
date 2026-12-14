@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>EPIC FILMS | Cinematic Wedding, YouTube &amp; Commercial Video Editing Studio</title>
+<meta name="description" content="EPIC FILMS is a video editing studio for wedding filmmakers, YouTubers, agencies and brands. Cinematic editing, color grading and storytelling, delivered on time.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;600;700;800&display=swap">
+<style>
+:root{--bg:#0b0b0c;--panel:#141416;--line:#2a2a2d;--text:#f4f1ea;--mute:#a09d96;--gold:#c9a96a;--on-gold:#14100a;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0b0c;--panel:#141416;--line:#2a2a2d;--text:#f4f1ea;--mute:#a09d96;--gold:#c9a96a;--on-gold:#14100a}}
+:root[data-theme="dark"]{--bg:#0b0b0c;--panel:#141416;--line:#2a2a2d;--text:#f4f1ea;--mute:#a09d96;--gold:#c9a96a;--on-gold:#14100a}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1rem/1.65 Manrope,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;margin:0;line-height:1.05}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .w{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:64px}
+.logo{font:700 1.45rem "Cormorant Garamond",serif;letter-spacing:.22em;text-decoration:none;white-space:nowrap;grid-column:2;grid-row:1;padding-left:.22em}
+.logo i{color:var(--gold);font-style:normal}
+nav{display:contents;font-size:.8rem;font-weight:700;letter-spacing:.05em}.nc,.nr{display:flex;gap:26px;grid-row:1}.nc{grid-column:1;justify-self:start}.nr{grid-column:3;justify-self:end}
+nav a{position:relative;text-decoration:none;color:var(--mute);padding:6px 2px;transition:color .35s ease,text-shadow .35s ease,transform .2s ease}
+nav a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--gold);box-shadow:0 0 8px var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+nav a:hover,nav a:focus-visible{color:var(--gold);text-shadow:0 0 14px rgba(201,169,106,.55)}
+nav a:hover::after,nav a:focus-visible::after{transform:scaleX(1)}
+nav a:active{transform:scale(.95)}
+nav a.on{color:var(--text);text-shadow:0 0 14px rgba(201,169,106,.4)}
+nav a.on::after{transform:scaleX(1);height:2px}
+#mb{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:4px;font:600 .85rem Manrope}
+@media(max-width:860px){#mb{display:block;grid-column:3;grid-row:1;justify-self:end}.logo{font-size:1.15rem;letter-spacing:.18em}nav{display:none;position:absolute;top:64px;left:0;right:0;margin-left:0;flex-direction:column;align-items:flex-start;background:var(--bg);padding:16px 20px;border-bottom:1px solid var(--line)}.nc,.nr{display:contents}nav.open{display:flex}nav.open a{padding:6px 0}}
+.btn{display:inline-block;background:var(--gold);color:var(--on-gold);font:800 .8rem Manrope;letter-spacing:.12em;text-transform:uppercase;padding:15px 26px;border:1px solid var(--gold);text-decoration:none;cursor:pointer;transition:.25s}
+.btn:hover{background:none;color:var(--gold)}
+.btn.o{background:none;color:var(--text);border-color:var(--text)}.btn.o:hover{color:var(--gold);border-color:var(--gold)}
+.hero{min-height:calc(100svh - 64px);display:grid;align-items:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 70% 30%,#3a2d18 0,transparent 55%),radial-gradient(ellipse at 20% 90%,#1d2330 0,transparent 55%),#070708}
+.hero::before,.hero::after{content:"";position:absolute;left:0;right:0;height:9%;background:#000;z-index:1}
+.hero::before{top:0}.hero::after{bottom:0}
+.hero .w{position:relative;z-index:2;padding-top:40px;padding-bottom:40px}
+.eyebrow{color:var(--gold);font-size:.75rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;margin-bottom:18px}
+.hero h1{font-size:clamp(2.7rem,8vw,6rem);max-width:13ch;letter-spacing:-.01em}
+.hero p{color:var(--mute);max-width:48ch;margin:20px 0 30px}
+.hero .btn{margin:0 10px 10px 0}
+.grain{position:absolute;inset:-50%;background:repeating-linear-gradient(115deg,transparent 0 60px,rgba(201,169,106,.05) 60px 61px);animation:drift 24s linear infinite}
+@keyframes drift{to{transform:translateX(120px)}}
+section{padding:84px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:14px}
+.lead{color:var(--mute);max-width:58ch;margin:0 0 36px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.team{display:flex;gap:14px;margin-top:24px;flex-wrap:wrap}
+.team div{flex:1 1 120px;aspect-ratio:3/4;background:linear-gradient(160deg,#242426,#111);border:1px solid var(--line);display:flex;align-items:flex-end;padding:10px;font-size:.78rem;color:var(--mute)}
+.sg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.sg div{background:var(--bg);padding:26px 22px;transition:.3s}.sg div:hover{background:var(--panel)}
+.sg b{color:var(--gold);font:600 .8rem Manrope;letter-spacing:.2em}
+.sg h3{font-size:1.45rem;margin-top:8px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.tabs button{font:600 .82rem Manrope;color:var(--mute);background:none;border:1px solid var(--line);padding:9px 16px;cursor:pointer;letter-spacing:.04em}
+.tabs button[aria-pressed="true"]{color:var(--on-gold);background:var(--gold);border-color:var(--gold)}
+.pg{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.card[hidden]{display:none}
+.card{background:none;border:0;color:inherit;text-align:left;padding:0;cursor:pointer;font:inherit}
+.th{aspect-ratio:16/9;position:relative;overflow:hidden;border:1px solid var(--line);transition:.4s}
+.card:hover .th{border-color:var(--gold);transform:translateY(-4px)}
+.th::before,.th::after{content:"";position:absolute;left:0;right:0;height:11%;background:#000;z-index:1}
+.th::before{top:0}.th::after{bottom:0}
+.pl{position:absolute;inset:0;margin:auto;width:60px;height:60px;border-radius:50%;border:1.5px solid var(--text);display:grid;place-items:center;z-index:2;backdrop-filter:blur(4px);transition:.3s}
+.pl::after{content:"";margin-left:4px;border-left:15px solid var(--text);border-top:9px solid transparent;border-bottom:9px solid transparent}
+.card:hover .pl{background:var(--gold);border-color:var(--gold);transform:scale(1.1)}
+.card:hover .pl::after{border-left-color:var(--on-gold)}
+.card h3{font-size:1.4rem;margin:14px 0 2px}.card small{color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-weight:600;font-size:.7rem}
+.g1{background:linear-gradient(135deg,#3b2a1a,#8a6a3a)}.g2{background:linear-gradient(135deg,#1a1d2b,#5a6488)}.g3{background:linear-gradient(135deg,#3a1a1a,#a05a4a)}.g4{background:linear-gradient(135deg,#2a2412,#c9a96a)}.g5{background:linear-gradient(135deg,#14202a,#3f7a8a)}.g6{background:linear-gradient(135deg,#2a1a30,#8a5a9a)}.g7{background:linear-gradient(135deg,#1c1c1c,#6a6a6a)}.g8{background:linear-gradient(135deg,#102418,#4a8a60)}
+.reel{aspect-ratio:21/9;max-height:480px;width:100%}
+.ba{position:relative;aspect-ratio:16/10;overflow:hidden;border:1px solid var(--line);user-select:none}
+.sc{position:absolute;inset:0;background:radial-gradient(circle at 68% 58%,#ffd9a0 0 7%,transparent 8%),linear-gradient(180deg,#27395e,#d98a5c 58%,#1c120d 58%);}
+.sc::after{content:"";position:absolute;left:0;right:0;bottom:0;height:42%;background:linear-gradient(100deg,#120b08 0 30%,transparent 30.5%),linear-gradient(80deg,transparent 60%,#1a100b 60.5%)}
+.ba .b{filter:var(--fb);clip-path:inset(0 50% 0 0)}.ba .a{filter:var(--fa)}
+.ba input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;z-index:3}
+.ba .bar{position:absolute;top:0;bottom:0;left:50%;width:2px;background:var(--gold);z-index:2;pointer-events:none}
+.ba em{position:absolute;top:12px;font:800 .68rem Manrope;letter-spacing:.14em;text-transform:uppercase;background:#000a;padding:4px 9px;z-index:2;font-style:normal}
+.ba em:first-of-type{left:12px}.ba em:last-of-type{right:12px;color:var(--gold)}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px;margin-top:34px}
+.three div{border-top:2px solid var(--gold);padding-top:14px}.three h3{font-size:1.4rem;margin-bottom:6px}.three p{margin:0;color:var(--mute);font-size:.95rem}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;padding:24px;border:1px solid var(--line);font-family:"Cormorant Garamond",serif;font-size:1.5rem;font-weight:600}
+.steps li::before{content:"0" counter(s);display:block;color:var(--gold);font:600 .8rem Manrope;letter-spacing:.2em;margin-bottom:8px}
+.why{columns:2 280px;gap:40px;list-style:none;padding:0;margin:0}
+.why li{padding:12px 0 12px 28px;border-bottom:1px solid var(--line);position:relative;break-inside:avoid}
+.why li::before{content:"";position:absolute;left:0;top:21px;width:14px;height:1px;background:var(--gold)}
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px}
+blockquote{margin:0;padding:26px;border:1px solid var(--line);background:var(--panel)}
+blockquote p{font:500 1.3rem/1.4 "Cormorant Garamond",serif;margin:0 0 14px}
+blockquote cite{font-style:normal;color:var(--gold);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+form{display:grid;gap:12px}
+input,select,textarea{width:100%;background:var(--panel);border:1px solid var(--line);color:var(--text);padding:14px;font:inherit}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none}
+.ci p{margin:0 0 12px;color:var(--mute)}.ci a{color:var(--text)}
+footer{border-top:1px solid var(--line);padding:30px 0 90px;color:var(--mute);font-size:.85rem}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:55;background:#25d366;color:#08210f;font:800 .85rem Manrope;text-decoration:none;padding:14px 18px;border-radius:999px;box-shadow:0 6px 24px #0008}
+.md{position:fixed;inset:0;background:#000d;z-index:100;display:none;place-items:center;padding:20px}.md.on{display:grid}
+.md div{width:min(900px,100%);aspect-ratio:16/9;background:#000;border:1px solid var(--gold);display:grid;place-items:center;text-align:center;color:var(--mute);padding:20px;position:relative}
+.md iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.md button{position:absolute;top:-44px;right:0;background:none;border:1px solid var(--line);color:var(--text);padding:8px 14px;cursor:pointer;font:600 .8rem Manrope}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.grain{animation:none}html{scroll-behavior:auto}}
+.brand{display:flex;justify-content:center;padding:16px 0 10px;background:var(--bg)}.brand img{height:88px;width:auto;display:block}
+</style>
+</head>
+<body>
+<a class="brand" href="#top" aria-label="EPIC FILMS home"><img src="data:image/png;base64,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" alt="EPIC FILMS logo" width="79" height="88"></a>
+<header><div class="w">
+<a class="logo" href="#top">EPIC<i> ·</i> FILMS</a>
+<button id="mb" aria-expanded="false">Menu</button>
+<nav id="nav"><span class="nc"><a href="#work">Portfolio</a><a href="#services">Our Services</a><a href="#process">Workflow</a></span><span class="nr"><a href="#about">About</a><a href="#contact">Contact</a></span></nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="grain"></div><div class="w">
+<div class="eyebrow">Video Editing Studio · Surat, India &amp; Worldwide</div>
+<h1>We Turn Moments Into Cinematic Stories.</h1>
+<p>Your story, cut to feel like a film. Premium wedding, YouTube, corporate and commercial editing for filmmakers, agencies and brands.</p>
+<a class="btn" href="#work">Explore Our Work</a><a class="btn o" href="#contact">Contact Us</a>
+</div></div>
+
+<section id="about"><div class="w rv"><div class="two"><div>
+<div class="eyebrow">About Us</div><h2>An editing studio built around story.</h2>
+<p class="lead">EPIC FILMS is a dedicated post-production studio based in Surat, Gujarat. We take raw footage from wedding filmmakers, creators and brands and shape it into films with rhythm, emotion and polish.</p>
+<p class="lead">Our approach is simple: find the story in the footage first, then build pacing, color and sound around it. Add your years of experience and studio history here.</p></div>
+</div></div></section>
+
+<section id="services"><div class="w rv">
+<div class="eyebrow">Our Services</div><h2>Everything from raw footage to final film.</h2><p class="lead">Eight specialist services under one roof.</p>
+<div class="sg">
+<div><b>01</b><h3>Cinematic Wedding Highlights</h3></div><div><b>02</b><h3>Full Wedding Films</h3></div><div><b>03</b><h3>Traditional Wedding Films</h3></div><div><b>04</b><h3>Pre-Wedding Films</h3></div><div><b>05</b><h3>Social Media Reels</h3></div><div><b>06</b><h3>Color Grading Showcase</h3></div><div><b>07</b><h3>Commercial Edit</h3></div><div><b>08</b><h3>YouTube Edit</h3></div>
+
+
+</div></div></section>
+
+<section id="work"><div class="w rv">
+<div class="eyebrow">Portfolio</div><h2>Our work</h2><p class="lead">Browse our work by category, then watch the full demo library on Google Drive.</p><p style="margin:-14px 0 30px"><a class="btn" href="https://drive.google.com/drive/folders/1IJ5LYpfBpY1vJIFgJdox5Be2QXPBPa0l" target="_blank" rel="noopener">Watch Demo Library</a></p>
+<div class="tabs" id="tabs" role="group" aria-label="Filter portfolio">
+<button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="h">Cinematic Highlights</button><button aria-pressed="false" data-f="w">Full Wedding Films</button><button aria-pressed="false" data-f="t">Traditional Weddings</button><button aria-pressed="false" data-f="l">Pre-Wedding Films</button><button aria-pressed="false" data-f="r">Social Reels</button><button aria-pressed="false" data-f="c">Color Grading</button><button aria-pressed="false" data-f="p">Commercial Edits</button><button aria-pressed="false" data-f="y">YouTube Edits</button>
+</div>
+<div class="pg">
+
+<button class="card" data-c="h" data-v=""><div class="th g2"><span class="pl"></span></div><small>Cinematic Highlights</small><h3>Golden Hour Highlights</h3></button>
+
+<button class="card" data-c="l" data-v=""><div class="th g4"><span class="pl"></span></div><small>Pre-Wedding Films</small><h3>Pre-Wedding Story</h3></button>
+<button class="card" data-c="y" data-v=""><div class="th g5"><span class="pl"></span></div><small>YouTube Edits</small><h3>Creator Channel Edit</h3></button>
+<button class="card" data-c="r" data-v=""><div class="th g6"><span class="pl"></span></div><small>Social Reels</small><h3>Festival Reel</h3></button>
+
+<button class="card" data-c="p" data-v=""><div class="th g8"><span class="pl"></span></div><small>Commercial Edits</small><h3>Brand Commercial</h3></button>
+</div></div></section>
+
+
+
+
+
+
+
+
+
+<section id="process"><div class="w rv">
+<div class="eyebrow">Our Creative Process</div><h2>A workflow you can trust.</h2><p class="lead">Six clear steps, so you always know where your project stands.</p>
+<ol class="steps"><li>Understanding Client Requirements</li><li>Footage &amp; Data Collection</li><li>Creative Editing</li><li>Color Grading &amp; Sound Design</li><li>Client Review &amp; Revisions</li><li>Final Delivery</li></ol>
+</div></section>
+
+<section id="why"><div class="w rv">
+<div class="eyebrow">Why Choose EPIC FILMS</div><h2>Made for long-term partnerships.</h2><p class="lead"></p>
+<ul class="why"><li>Experienced editing team</li><li>Professional storytelling</li><li>Premium cinematic quality</li><li>Professional color grading</li><li>Dedicated project management</li><li>Reliable delivery timelines</li><li>Long-term client partnerships</li></ul>
+</div></section>
+
+
+
+
+
+
+
+
+<section id="contact"><div class="w rv"><div class="two">
+<div class="ci"><div class="eyebrow">Contact Us</div><h2>Let’s cut your next film.</h2>
+<p>Share your project and get a quotation within one working day.</p>
+<p><a href="mailto:epicedit.films@gmail.com">epicedit.films@gmail.com</a></p>
+<p><a href="tel:+919638161935">+91 96381 61935</a></p>
+<p><a href="https://instagram.com/epicfilms_ef" target="_blank" rel="noopener">Instagram: @epicfilms_ef</a></p>
+
+<a class="btn" href="https://wa.me/919638161935" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+<form id="f"><input name="n" placeholder="Your name" required><input name="e" type="email" placeholder="Email" required>
+<select name="s"><option>Cinematic Wedding Highlights</option><option>Full Wedding Films</option><option>Traditional Wedding Films</option><option>Pre-Wedding Films</option><option>Social Media Reels</option><option>Color Grading Showcase</option><option>Commercial Edit</option><option>YouTube Edit</option><option>Other</option></select>
+<select name="q"><option>General enquiry</option><option>Project quotation request</option></select>
+<textarea name="m" rows="4" placeholder="Tell us about your project, footage size and deadline"></textarea>
+<button class="btn" type="submit">Send Enquiry</button></form>
+</div></div></section>
+</main>
+
+<a class="wa" href="https://wa.me/919638161935" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+<div class="md" id="md" role="dialog" aria-modal="true"><div id="mc"><button id="mx">Close</button><span>Watch this demo and our full edit library on Google Drive.<br><br><a class="btn" href="https://drive.google.com/drive/folders/1IJ5LYpfBpY1vJIFgJdox5Be2QXPBPa0l" target="_blank" rel="noopener">Open Demo Library</a></span></div></div>
+
+<script>
+var $=function(s,r){return(r||document).querySelectorAll(s)};
+var nav=document.getElementById('nav'),mb=document.getElementById('mb');
+mb.onclick=function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)};
+$('nav a').forEach(function(a){a.onclick=function(){nav.classList.remove('open');$('nav a').forEach(function(x){x.classList.remove('on')});a.classList.add('on')}});
+var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){$('nav a').forEach(function(x){x.classList.toggle('on',x.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+['services','work','process','about','contact'].forEach(function(i){var s=document.getElementById(i);if(s)so.observe(s)});
+$('#tabs button').forEach(function(b){b.onclick=function(){
+ $('#tabs button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+ $('.pg .card').forEach(function(c){c.hidden=!(b.dataset.f==='all'||c.dataset.c===b.dataset.f)})}});
+var md=document.getElementById('md'),mc=document.getElementById('mc');
+$('.card').forEach(function(c){c.onclick=function(){
+ var f=mc.querySelector('iframe');if(f)f.remove();
+ if(c.dataset.v){var i=document.createElement('iframe');i.src=c.dataset.v;i.allow='autoplay; fullscreen';i.title='Video';mc.appendChild(i)}
+ md.classList.add('on')}});
+function cl(){md.classList.remove('on');var f=mc.querySelector('iframe');if(f)f.remove()}
+document.getElementById('mx').onclick=cl;md.onclick=function(e){if(e.target===md)cl()};
+document.onkeydown=function(e){if(e.key==='Escape')cl()};
+$('.ba').forEach(function(w){var r=w.querySelector('input'),b=w.querySelector('.b'),l=w.querySelector('.bar');
+ r.oninput=function(){b.style.clipPath='inset(0 '+(100-r.value)+'% 0 0)';l.style.left=r.value+'%'}});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.1});
+$('.rv').forEach(function(e){io.observe(e)});
+document.getElementById('f').onsubmit=function(e){e.preventDefault();var d=new FormData(e.target);
+ var t='New enquiry from '+d.get('n')+' ('+d.get('e')+')%0AService: '+encodeURIComponent(d.get('s'))+'%0AType: '+encodeURIComponent(d.get('q'))+'%0A'+encodeURIComponent(d.get('m'));
+ window.open('https://wa.me/919638161935?text='+t,'_blank')};
+</script>
+</body>
+</html>
